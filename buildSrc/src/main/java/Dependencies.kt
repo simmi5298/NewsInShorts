@@ -1,0 +1,45 @@
+object Dependencies {
+    // buildSrc/src/main/kotlin/Dependencies.kt (using Kotlin)
+
+    // Core & UI & Lifecycle
+    val coreKtx by lazy { "androidx.core:core-ktx:${Versions.coreKtx}" }
+    val appcompat by lazy { "androidx.appcompat:appcompat:${Versions.appcompat}" }           // Added
+    val material by lazy { "com.google.android.material:material:${Versions.material}" } // Added
+    val lifecycleRuntimeKtx by lazy { "androidx.lifecycle:lifecycle-runtime-ktx:${Versions.lifecycleRuntimeKtx}" }
+    val activityCompose by lazy { "androidx.activity:activity-compose:${Versions.activityCompose}" }
+
+    // Testing
+    val junit by lazy { "junit:junit:${Versions.junit}" }
+    val androidxJunit by lazy { "androidx.test.ext:junit:${Versions.androidxJunit}" } // Ensured name matches Versions
+    val espressoCore by lazy { "androidx.test.espresso:espresso-core:${Versions.espressoCore}" }
+
+    // Compose
+    val composeBom by lazy { "androidx.compose:compose-bom:${Versions.composeBom}" }
+    val composeUi by lazy { "androidx.compose.ui:ui" }
+    val composeUiGraphics by lazy { "androidx.compose.ui:ui-graphics" }
+    val composeUiTooling by lazy { "androidx.compose.ui:ui-tooling" }
+    val composeUiToolingPreview by lazy { "androidx.compose.ui:ui-tooling-preview" }
+    val composeMaterial3 by lazy { "androidx.compose.material3:material3" }
+
+    // Compose testing
+    val composeUiTestManifest by lazy { "androidx.compose.ui:ui-test-manifest" }
+    val composeUiTestJunit4 by lazy { "androidx.compose.ui:ui-test-junit4" }
+    val hiltAndroid by lazy { "com.google.dagger:hilt-android:${Versions.hilt}" }
+    val hiltAndroidCompiler by lazy {"com.google.dagger:hilt-android-compiler:${Versions.hiltCompiler}"}
+    val hiltCompiler by lazy {"com.google.dagger:hilt-compiler:${Versions.hiltCompiler}"}
+    val hiltNavigationCompose by lazy { "androidx.hilt:hilt-navigation-compose:${Versions.hiltNavigationCompose}" }
+    val retrofit by lazy { "com.squareup.retrofit2:retrofit:${Versions.retrofit}" }
+    val okhttp3 by lazy { "com.squareup.okhttp3:okhttp:${Versions.okhttp}" }
+    val gsonConverter by lazy { "com.squareup.retrofit2:converter-gson:${Versions.gsonConverter}" }
+    val moshi by lazy { "com.squareup.moshi:moshi-kotlin:${Versions.moshi}" }
+    val moshiConverter by lazy { "com.squareup.retrofit2:converter-moshi:${Versions.moshiConverter}" }
+    val loggingInterceptor by lazy { "com.squareup.okhttp3:logging-interceptor:${Versions.loggingInterceptor}" }
+
+    val coroutinesCore by lazy { "org.jetbrains.kotlinx:kotlinx-coroutines-core:${Versions.coroutines}" }
+    val coroutinesAndroid by lazy { "org.jetbrains.kotlinx:kotlinx-coroutines-android:${Versions.coroutines}" }
+    val splashScreen by lazy { "androidx.core:core-splashscreen:${Versions.splashScreen}" }
+    val coil by lazy { "io.coil-kt:coil-compose:${Versions.coil}" }
+}
+object Module{
+    const val utilities =":utilities"
+}
